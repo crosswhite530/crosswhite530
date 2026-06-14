@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Austin 👋
 
-<!--
-**crosswhite530/crosswhite530** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm building AI-powered sports analytics systems — currently developing a computer vision pipeline that analyzes motocross footage in real time to detect maneuvers and deliver actionable coaching feedback.
 
-Here are some ideas to get you started:
+## What I'm Working On
+- 🏍️ **Motocross AI Coaching System** — YOLOv8-Pose + Claude API pipeline for real-time technique analysis and feedback
+- 📚 Deepening skills in computer vision, pose estimation, and multi-model AI orchestration
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech
+Python · YOLOv8 · OpenCV · Pose Estimation · Claude API · VS Code
+
+## Goals
+Building toward AI Engineering roles focused on real-world perception and video analysis problems.
